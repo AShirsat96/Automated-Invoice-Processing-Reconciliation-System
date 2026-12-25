@@ -1,4 +1,4 @@
-# AWS Textract Invoice Extraction Pipeline
+# Automated Invoice Processing & Reconciliation System
 
 ![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?style=flat&logo=python&logoColor=white)
 ![AWS Textract](https://img.shields.io/badge/AWS-Textract-FF9900?style=flat&logo=amazonaws&logoColor=white)
@@ -7,7 +7,7 @@
 ![Pandas](https://img.shields.io/badge/Pandas-DataFrames-150458?style=flat&logo=pandas&logoColor=white)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 
-A production-ready document intelligence pipeline that extracts structured data from PDF and image supplier invoices (commercial invoices and maritime bunker delivery notes) using **AWS Textract `AnalyzeExpense`**, with a built-in deterministic offline sample mode when AWS credentials are not configured. Extracted headers and line items are normalized via **Pydantic v2**, audited for exact `Decimal` arithmetic consistency and OCR confidence, and exported to ERP-ready **CSV** and **JSON** through a single-screen **Streamlit** workbench.
+A production-ready automated invoice processing and reconciliation system that extracts structured data from PDF and image supplier invoices (commercial invoices and maritime bunker delivery notes) using AWS Textract AnalyzeExpense, with a built-in deterministic offline sample mode when AWS credentials are not configured. Extracted headers and line items are normalized via Pydantic v2, audited for exact Decimal arithmetic consistency and OCR confidence, and exported to ERP-ready CSV and JSON through a single-screen Streamlit workbench.
 
 ---
 
