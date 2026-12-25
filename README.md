@@ -96,8 +96,8 @@ python -m pytest -v
 ### 4. Optional: Run with Docker
 
 ```bash
-docker build -t textract-invoice-pipeline .
-docker run --rm -p 8501:8501 --env-file .env.example textract-invoice-pipeline
+docker build -t invoice-reconciliation-pipeline .
+docker run --rm -p 8501:8501 --env-file .env.example invoice-reconciliation-pipeline
 ```
 
 ---
@@ -105,7 +105,7 @@ docker run --rm -p 8501:8501 --env-file .env.example textract-invoice-pipeline
 ## Repository structure
 
 ```text
-AWS_Textract_Analyze_Invoice/
+Automated-Invoice-Processing-Reconciliation-System/
 ├── app.py                              # Streamlit Document Intelligence Workbench
 ├── assets/
 │   ├── Commercial_Invoice_Demo.png     # Commercial invoice extraction screenshot
